@@ -1,0 +1,16 @@
+{
+  "name": "1password",
+  "version": "1.0.0",
+  "description": "Set up and use 1Password CLI (op). Use when installing the CLI, enabling desktop app integration, signing in (single or multi-account), or reading/injecting/running secrets via op.",
+  "author": "OpenClaw Team",
+  "license": "MIT",
+  "created": "2026-02-23T11:46:00.749839",
+  "type": "system-skill",
+  "files": [
+    "SKILL.md",
+    "references/cli-examples.md",
+    "references/get-started.md"
+  ],
+  "file_count": 3,
+  "source": "OpenClaw Official"
+}
